@@ -1,0 +1,19 @@
+# Data
+Data/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Jupyter
+.jupyter/
+
+# macOS
+.DS_Store
